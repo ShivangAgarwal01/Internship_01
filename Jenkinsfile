@@ -30,7 +30,7 @@ pipeline {
         // Where the page lives on the server. The folder must already exist:
         // scp does not create directories. prodcomtech owns its home folder,
         // so no sudo and no chown are needed here.
-        DEPLOY_DIR = '/home/bizkarm-test'
+        DEPLOY_DIR = '/home/bizkarm-tst'
 
         // Fill this in once Lalan decides how the folder gets a URL.
         // While it is empty, the Health Check stage is skipped.
