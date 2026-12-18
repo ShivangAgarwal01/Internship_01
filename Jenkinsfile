@@ -34,7 +34,7 @@ pipeline {
 
         // Fill this in once Lalan decides how the folder gets a URL.
         // While it is empty, the Health Check stage is skipped.
-        HEALTH_URL = 'http://pipeline.bizkarm.in/nothing.html'
+        HEALTH_URL = 'http://pipeline.bizkarm.in/index.html'
     }
 
     // Stages run top to bottom. The first failure stops the run.
